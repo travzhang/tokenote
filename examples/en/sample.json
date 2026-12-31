@@ -1,0 +1,752 @@
+{
+  "engine": "spacy",
+  "engineVersion": "3.8.21",
+  "results": [
+    {
+      "tokens": [
+        {
+          "text": "I",
+          "start": 0,
+          "end": 1,
+          "lemma": "I",
+          "pos": "noun",
+          "rawPos": [
+            "PRP"
+          ],
+          "pronunciation": {
+            "system": "ipa",
+            "text": "ˈaɪ",
+            "variants": {
+              "us": "ˈaɪ",
+              "gb": "ˈaɪ",
+              "rp": "ˈaɪ"
+            }
+          }
+        },
+        {
+          "text": "went",
+          "start": 2,
+          "end": 6,
+          "lemma": "go",
+          "pos": "verb",
+          "rawPos": [
+            "VBD"
+          ],
+          "pronunciation": {
+            "system": "ipa",
+            "text": "ˈwɛnt",
+            "variants": {
+              "us": "ˈwɛnt",
+              "gb": "wˈɛnt",
+              "rp": "wˈɛnt"
+            }
+          }
+        },
+        {
+          "text": "to",
+          "start": 7,
+          "end": 9,
+          "lemma": "to",
+          "pos": "particle",
+          "rawPos": [
+            "IN"
+          ],
+          "pronunciation": {
+            "system": "ipa",
+            "text": "ˈtu",
+            "variants": {
+              "us": "ˈtu",
+              "gb": "tˈuː",
+              "rp": "tˈuː"
+            }
+          }
+        },
+        {
+          "text": "New",
+          "start": 10,
+          "end": 13,
+          "lemma": "New",
+          "pos": "noun",
+          "rawPos": [
+            "NNP"
+          ],
+          "pronunciation": {
+            "system": "ipa",
+            "text": "ˈnju",
+            "variants": {
+              "us": "ˈnju",
+              "gb": "njˈuː",
+              "rp": "njˈuː"
+            }
+          }
+        },
+        {
+          "text": "York",
+          "start": 14,
+          "end": 18,
+          "lemma": "York",
+          "pos": "noun",
+          "rawPos": [
+            "NNP"
+          ],
+          "pronunciation": {
+            "system": "ipa",
+            "text": "ˈjɔɹk",
+            "variants": {
+              "us": "ˈjɔɹk",
+              "gb": "jˈɔːk",
+              "rp": "jˈɔːk"
+            }
+          }
+        },
+        {
+          "text": "with",
+          "start": 19,
+          "end": 23,
+          "lemma": "with",
+          "pos": "particle",
+          "rawPos": [
+            "IN"
+          ],
+          "pronunciation": {
+            "system": "ipa",
+            "text": "ˈwɪð",
+            "variants": {
+              "us": "ˈwɪð",
+              "gb": "wˈɪð",
+              "rp": "wˈɪð"
+            }
+          }
+        },
+        {
+          "text": "my",
+          "start": 24,
+          "end": 26,
+          "lemma": "my",
+          "pos": "noun",
+          "rawPos": [
+            "PRP$"
+          ],
+          "pronunciation": {
+            "system": "ipa",
+            "text": "ˈmaɪ",
+            "variants": {
+              "us": "ˈmaɪ",
+              "gb": "mˈaɪ",
+              "rp": "mˈaɪ"
+            }
+          }
+        },
+        {
+          "text": "friends",
+          "start": 27,
+          "end": 34,
+          "lemma": "friend",
+          "pos": "noun",
+          "rawPos": [
+            "NNS"
+          ],
+          "pronunciation": {
+            "system": "ipa",
+            "text": "ˈfɹɛndz",
+            "variants": {
+              "us": "ˈfɹɛndz",
+              "gb": "fɹˈɛndz",
+              "rp": "fɹˈɛndz"
+            }
+          }
+        },
+        {
+          "text": "last",
+          "start": 35,
+          "end": 39,
+          "lemma": "last",
+          "pos": "adjective",
+          "rawPos": [
+            "JJ"
+          ],
+          "pronunciation": {
+            "system": "ipa",
+            "text": "ˈɫæs",
+            "variants": {
+              "us": "ˈɫæs",
+              "gb": "lˈast",
+              "rp": "lˈɑːst"
+            }
+          }
+        },
+        {
+          "text": "week",
+          "start": 40,
+          "end": 44,
+          "lemma": "week",
+          "pos": "noun",
+          "rawPos": [
+            "NN"
+          ],
+          "pronunciation": {
+            "system": "ipa",
+            "text": "ˈwik",
+            "variants": {
+              "us": "ˈwik",
+              "gb": "wˈiːk",
+              "rp": "wˈiːk"
+            }
+          }
+        },
+        {
+          "text": ".",
+          "start": 44,
+          "end": 45,
+          "lemma": ".",
+          "pos": "other",
+          "rawPos": [
+            "."
+          ]
+        }
+      ]
+    },
+    {
+      "tokens": [
+        {
+          "text": "She",
+          "start": 0,
+          "end": 3,
+          "lemma": "she",
+          "pos": "noun",
+          "rawPos": [
+            "PRP"
+          ],
+          "pronunciation": {
+            "system": "ipa",
+            "text": "ˈʃi",
+            "variants": {
+              "us": "ˈʃi",
+              "gb": "ʃˈiː",
+              "rp": "ʃˈiː"
+            }
+          }
+        },
+        {
+          "text": "does",
+          "start": 4,
+          "end": 8,
+          "lemma": "do",
+          "pos": "auxiliary",
+          "rawPos": [
+            "VBZ"
+          ],
+          "pronunciation": {
+            "system": "ipa",
+            "text": "ˈdəz",
+            "variants": {
+              "us": "ˈdəz",
+              "gb": "dˈʌz",
+              "rp": "dˈʌz"
+            }
+          }
+        },
+        {
+          "text": "n't",
+          "start": 8,
+          "end": 11,
+          "lemma": "not",
+          "pos": "particle",
+          "rawPos": [
+            "RB"
+          ],
+          "pronunciation": {
+            "system": "ipa",
+            "text": "ˈnɑt",
+            "variants": {
+              "us": "ˈnɑt",
+              "gb": "nˈɒt",
+              "rp": "nˈɒt"
+            }
+          }
+        },
+        {
+          "text": "like",
+          "start": 12,
+          "end": 16,
+          "lemma": "like",
+          "pos": "verb",
+          "rawPos": [
+            "VB"
+          ],
+          "pronunciation": {
+            "system": "ipa",
+            "text": "ˈɫaɪk",
+            "variants": {
+              "us": "ˈɫaɪk",
+              "gb": "lˈaɪk",
+              "rp": "lˈaɪk"
+            }
+          }
+        },
+        {
+          "text": "the",
+          "start": 17,
+          "end": 20,
+          "lemma": "the",
+          "pos": "particle",
+          "rawPos": [
+            "DT"
+          ],
+          "pronunciation": {
+            "system": "ipa",
+            "text": "ˈðə",
+            "variants": {
+              "us": "ˈðə",
+              "gb": "ðˈə",
+              "rp": "ðə"
+            }
+          }
+        },
+        {
+          "text": "new",
+          "start": 21,
+          "end": 24,
+          "lemma": "new",
+          "pos": "adjective",
+          "rawPos": [
+            "JJ"
+          ],
+          "pronunciation": {
+            "system": "ipa",
+            "text": "ˈnju",
+            "variants": {
+              "us": "ˈnju",
+              "gb": "njˈuː",
+              "rp": "njˈuː"
+            }
+          }
+        },
+        {
+          "text": "design",
+          "start": 25,
+          "end": 31,
+          "lemma": "design",
+          "pos": "noun",
+          "rawPos": [
+            "NN"
+          ],
+          "pronunciation": {
+            "system": "ipa",
+            "text": "dɪˈzaɪn",
+            "variants": {
+              "us": "dɪˈzaɪn",
+              "gb": "dɪzˈaɪn",
+              "rp": "dɪzˈaɪn"
+            }
+          }
+        },
+        {
+          "text": ",",
+          "start": 31,
+          "end": 32,
+          "lemma": ",",
+          "pos": "other",
+          "rawPos": [
+            ","
+          ]
+        },
+        {
+          "text": "but",
+          "start": 33,
+          "end": 36,
+          "lemma": "but",
+          "pos": "particle",
+          "rawPos": [
+            "CC"
+          ],
+          "pronunciation": {
+            "system": "ipa",
+            "text": "ˈbət",
+            "variants": {
+              "us": "ˈbət",
+              "gb": "bˈʌt",
+              "rp": "bˈʌt"
+            }
+          }
+        },
+        {
+          "text": "I",
+          "start": 37,
+          "end": 38,
+          "lemma": "I",
+          "pos": "noun",
+          "rawPos": [
+            "PRP"
+          ],
+          "pronunciation": {
+            "system": "ipa",
+            "text": "ˈaɪ",
+            "variants": {
+              "us": "ˈaɪ",
+              "gb": "ˈaɪ",
+              "rp": "ˈaɪ"
+            }
+          }
+        },
+        {
+          "text": "have",
+          "start": 39,
+          "end": 43,
+          "lemma": "have",
+          "pos": "verb",
+          "rawPos": [
+            "VBP"
+          ],
+          "pronunciation": {
+            "system": "ipa",
+            "text": "ˈhæv",
+            "variants": {
+              "us": "ˈhæv",
+              "gb": "hˈav",
+              "rp": "hˈæv"
+            }
+          }
+        },
+        {
+          "text": "two",
+          "start": 44,
+          "end": 47,
+          "lemma": "two",
+          "pos": "other",
+          "rawPos": [
+            "CD"
+          ],
+          "pronunciation": {
+            "system": "ipa",
+            "text": "ˈtu",
+            "variants": {
+              "us": "ˈtu",
+              "gb": "tˈuː",
+              "rp": "tˈuː"
+            }
+          }
+        },
+        {
+          "text": "better",
+          "start": 48,
+          "end": 54,
+          "lemma": "well",
+          "pos": "adjective",
+          "rawPos": [
+            "JJR"
+          ],
+          "pronunciation": {
+            "system": "ipa",
+            "text": "ˈbɛtɝ",
+            "variants": {
+              "us": "ˈbɛtɝ",
+              "gb": "bˈɛtə",
+              "rp": "bˈɛtɐ"
+            }
+          }
+        },
+        {
+          "text": "ideas",
+          "start": 55,
+          "end": 60,
+          "lemma": "idea",
+          "pos": "noun",
+          "rawPos": [
+            "NNS"
+          ],
+          "pronunciation": {
+            "system": "ipa",
+            "text": "aɪˈdiəz",
+            "variants": {
+              "us": "aɪˈdiəz",
+              "gb": "aɪdˈiəz",
+              "rp": "aɪdˈiəz"
+            }
+          }
+        },
+        {
+          "text": ".",
+          "start": 60,
+          "end": 61,
+          "lemma": ".",
+          "pos": "other",
+          "rawPos": [
+            "."
+          ]
+        }
+      ]
+    },
+    {
+      "tokens": [
+        {
+          "text": "If",
+          "start": 0,
+          "end": 2,
+          "lemma": "if",
+          "pos": "particle",
+          "rawPos": [
+            "IN"
+          ],
+          "pronunciation": {
+            "system": "ipa",
+            "text": "ˈɪf",
+            "variants": {
+              "us": "ˈɪf",
+              "gb": "ˈɪf",
+              "rp": "ˈɪf"
+            }
+          }
+        },
+        {
+          "text": "it",
+          "start": 3,
+          "end": 5,
+          "lemma": "it",
+          "pos": "noun",
+          "rawPos": [
+            "PRP"
+          ],
+          "pronunciation": {
+            "system": "ipa",
+            "text": "ˈɪt",
+            "variants": {
+              "us": "ˈɪt",
+              "gb": "ˈɪt",
+              "rp": "ˈɪt"
+            }
+          }
+        },
+        {
+          "text": "rains",
+          "start": 6,
+          "end": 11,
+          "lemma": "rain",
+          "pos": "verb",
+          "rawPos": [
+            "VBZ"
+          ],
+          "pronunciation": {
+            "system": "ipa",
+            "text": "ˈɹeɪnz",
+            "variants": {
+              "us": "ˈɹeɪnz",
+              "gb": "ɹˈeɪnz",
+              "rp": "ɹˈeɪnz"
+            }
+          }
+        },
+        {
+          "text": "tomorrow",
+          "start": 12,
+          "end": 20,
+          "lemma": "tomorrow",
+          "pos": "noun",
+          "rawPos": [
+            "NN"
+          ],
+          "pronunciation": {
+            "system": "ipa",
+            "text": "təˈmɑˌɹoʊ",
+            "variants": {
+              "us": "təˈmɑˌɹoʊ",
+              "gb": "təmˈɒɹəʊ",
+              "rp": "təmˈɒɹəʊ"
+            }
+          }
+        },
+        {
+          "text": ",",
+          "start": 20,
+          "end": 21,
+          "lemma": ",",
+          "pos": "other",
+          "rawPos": [
+            ","
+          ]
+        },
+        {
+          "text": "we",
+          "start": 22,
+          "end": 24,
+          "lemma": "we",
+          "pos": "noun",
+          "rawPos": [
+            "PRP"
+          ],
+          "pronunciation": {
+            "system": "ipa",
+            "text": "ˈwi",
+            "variants": {
+              "us": "ˈwi",
+              "gb": "wˈiː",
+              "rp": "wˈiː"
+            }
+          }
+        },
+        {
+          "text": "'ll",
+          "start": 24,
+          "end": 27,
+          "lemma": "will",
+          "pos": "auxiliary",
+          "rawPos": [
+            "MD"
+          ],
+          "pronunciation": {
+            "system": "ipa",
+            "text": "ˈwɪɫ",
+            "variants": {
+              "us": "ˈwɪɫ",
+              "gb": "wˈɪl",
+              "rp": "wˈɪl"
+            }
+          }
+        },
+        {
+          "text": "stay",
+          "start": 28,
+          "end": 32,
+          "lemma": "stay",
+          "pos": "verb",
+          "rawPos": [
+            "VB"
+          ],
+          "pronunciation": {
+            "system": "ipa",
+            "text": "ˈsteɪ",
+            "variants": {
+              "us": "ˈsteɪ",
+              "gb": "stˈeɪ",
+              "rp": "stˈeɪ"
+            }
+          }
+        },
+        {
+          "text": "at",
+          "start": 33,
+          "end": 35,
+          "lemma": "at",
+          "pos": "particle",
+          "rawPos": [
+            "IN"
+          ],
+          "pronunciation": {
+            "system": "ipa",
+            "text": "ˈæt",
+            "variants": {
+              "us": "ˈæt",
+              "gb": "ˈat",
+              "rp": "ˈæt"
+            }
+          }
+        },
+        {
+          "text": "home",
+          "start": 36,
+          "end": 40,
+          "lemma": "home",
+          "pos": "noun",
+          "rawPos": [
+            "NN"
+          ],
+          "pronunciation": {
+            "system": "ipa",
+            "text": "ˈhoʊm",
+            "variants": {
+              "us": "ˈhoʊm",
+              "gb": "hˈəʊm",
+              "rp": "hˈəʊm"
+            }
+          }
+        },
+        {
+          "text": "and",
+          "start": 41,
+          "end": 44,
+          "lemma": "and",
+          "pos": "particle",
+          "rawPos": [
+            "CC"
+          ],
+          "pronunciation": {
+            "system": "ipa",
+            "text": "ˈænd",
+            "variants": {
+              "us": "ˈænd",
+              "gb": "ˈand",
+              "rp": "ˈænd"
+            }
+          }
+        },
+        {
+          "text": "watch",
+          "start": 45,
+          "end": 50,
+          "lemma": "watch",
+          "pos": "verb",
+          "rawPos": [
+            "VB"
+          ],
+          "pronunciation": {
+            "system": "ipa",
+            "text": "ˈwɑtʃ",
+            "variants": {
+              "us": "ˈwɑtʃ",
+              "gb": "wˈɒtʃ",
+              "rp": "wˈɒtʃ"
+            }
+          }
+        },
+        {
+          "text": "a",
+          "start": 51,
+          "end": 52,
+          "lemma": "a",
+          "pos": "particle",
+          "rawPos": [
+            "DT"
+          ],
+          "pronunciation": {
+            "system": "ipa",
+            "text": "ˈeɪ",
+            "variants": {
+              "us": "ˈeɪ",
+              "gb": "ˈeɪ",
+              "rp": "ˈeɪ"
+            }
+          }
+        },
+        {
+          "text": "movie",
+          "start": 53,
+          "end": 58,
+          "lemma": "movie",
+          "pos": "noun",
+          "rawPos": [
+            "NN"
+          ],
+          "pronunciation": {
+            "system": "ipa",
+            "text": "ˈmuvi",
+            "variants": {
+              "us": "ˈmuvi",
+              "gb": "mˈuːvi",
+              "rp": "mˈuːvi"
+            }
+          }
+        },
+        {
+          "text": ".",
+          "start": 58,
+          "end": 59,
+          "lemma": ".",
+          "pos": "other",
+          "rawPos": [
+            "."
+          ]
+        }
+      ]
+    }
+  ]
+}

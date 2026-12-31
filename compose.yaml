@@ -1,0 +1,16 @@
+services:
+  tokenote:
+    build: .
+    ports:
+      - "${PORT:-3000}:8000"
+    environment:
+      LANGS: ${LANGS:-ja,en,zh,ko}
+    restart: unless-stopped
+    # docker compose up --build --watch 时，源码变更会同步进容器并重启
+    develop:
+      watch:
+        - action: sync+restart
+          path: ./src
+          target: /srv/src
+        - action: rebuild
+          path: ./uv.lock

@@ -1,0 +1,5 @@
+open-dict-data/ipa-dict
+commit: 972cd67dd5f96bc5660e28070cde26e3928abcd7
+files: data/en_US.txt, data/en_UK.txt
+en_US: General American
+en_UK: Received Pronunciation

@@ -1,0 +1,258 @@
+{
+  "engine": "sudachi",
+  "engineVersion": "0.7.0",
+  "results": [
+    {
+      "tokens": [
+        {
+          "text": "東京都",
+          "start": 0,
+          "end": 3,
+          "lemma": "東京都",
+          "pos": "noun",
+          "rawPos": [
+            "名詞",
+            "固有名詞",
+            "地名",
+            "一般",
+            "*",
+            "*"
+          ],
+          "pronunciation": {
+            "system": "katakana",
+            "text": "トウキョウト"
+          },
+          "normalizedForm": "東京都",
+          "oov": false
+        },
+        {
+          "text": "に",
+          "start": 3,
+          "end": 4,
+          "lemma": "に",
+          "pos": "particle",
+          "rawPos": [
+            "助詞",
+            "格助詞",
+            "*",
+            "*",
+            "*",
+            "*"
+          ],
+          "pronunciation": {
+            "system": "katakana",
+            "text": "ニ"
+          },
+          "normalizedForm": "に",
+          "oov": false
+        },
+        {
+          "text": "行きます",
+          "start": 4,
+          "end": 8,
+          "lemma": "行く",
+          "pos": "verb",
+          "rawPos": [
+            "動詞",
+            "非自立可能",
+            "*",
+            "*",
+            "五段-カ行",
+            "連用形-一般"
+          ],
+          "pronunciation": {
+            "system": "katakana",
+            "text": "イキマス"
+          },
+          "normalizedForm": "行くます",
+          "oov": false,
+          "morphemes": [
+            {
+              "form": "行き",
+              "lemma": "行く",
+              "pos": "動詞"
+            },
+            {
+              "form": "ます",
+              "lemma": "ます",
+              "pos": "助動詞"
+            }
+          ]
+        },
+        {
+          "text": "。",
+          "start": 8,
+          "end": 9,
+          "lemma": "。",
+          "pos": "other",
+          "rawPos": [
+            "補助記号",
+            "句点",
+            "*",
+            "*",
+            "*",
+            "*"
+          ],
+          "pronunciation": {
+            "system": "katakana",
+            "text": "。"
+          },
+          "normalizedForm": "。",
+          "oov": false
+        }
+      ]
+    },
+    {
+      "tokens": [
+        {
+          "text": "私",
+          "start": 0,
+          "end": 1,
+          "lemma": "私",
+          "pos": "noun",
+          "rawPos": [
+            "代名詞",
+            "*",
+            "*",
+            "*",
+            "*",
+            "*"
+          ],
+          "pronunciation": {
+            "system": "katakana",
+            "text": "ワタクシ"
+          },
+          "normalizedForm": "私",
+          "oov": false
+        },
+        {
+          "text": "は",
+          "start": 1,
+          "end": 2,
+          "lemma": "は",
+          "pos": "particle",
+          "rawPos": [
+            "助詞",
+            "係助詞",
+            "*",
+            "*",
+            "*",
+            "*"
+          ],
+          "pronunciation": {
+            "system": "katakana",
+            "text": "ハ"
+          },
+          "normalizedForm": "は",
+          "oov": false
+        },
+        {
+          "text": "寿司",
+          "start": 2,
+          "end": 4,
+          "lemma": "寿司",
+          "pos": "noun",
+          "rawPos": [
+            "名詞",
+            "普通名詞",
+            "一般",
+            "*",
+            "*",
+            "*"
+          ],
+          "pronunciation": {
+            "system": "katakana",
+            "text": "スシ"
+          },
+          "normalizedForm": "寿司",
+          "oov": false
+        },
+        {
+          "text": "を",
+          "start": 4,
+          "end": 5,
+          "lemma": "を",
+          "pos": "particle",
+          "rawPos": [
+            "助詞",
+            "格助詞",
+            "*",
+            "*",
+            "*",
+            "*"
+          ],
+          "pronunciation": {
+            "system": "katakana",
+            "text": "ヲ"
+          },
+          "normalizedForm": "を",
+          "oov": false
+        },
+        {
+          "text": "食べています",
+          "start": 5,
+          "end": 11,
+          "lemma": "食べる",
+          "pos": "verb",
+          "rawPos": [
+            "動詞",
+            "一般",
+            "*",
+            "*",
+            "下一段-バ行",
+            "連用形-一般"
+          ],
+          "pronunciation": {
+            "system": "katakana",
+            "text": "タベテイマス"
+          },
+          "normalizedForm": "食べるて居るます",
+          "oov": false,
+          "morphemes": [
+            {
+              "form": "食べ",
+              "lemma": "食べる",
+              "pos": "動詞"
+            },
+            {
+              "form": "て",
+              "lemma": "て",
+              "pos": "助詞"
+            },
+            {
+              "form": "い",
+              "lemma": "いる",
+              "pos": "動詞"
+            },
+            {
+              "form": "ます",
+              "lemma": "ます",
+              "pos": "助動詞"
+            }
+          ]
+        },
+        {
+          "text": "。",
+          "start": 11,
+          "end": 12,
+          "lemma": "。",
+          "pos": "other",
+          "rawPos": [
+            "補助記号",
+            "句点",
+            "*",
+            "*",
+            "*",
+            "*"
+          ],
+          "pronunciation": {
+            "system": "katakana",
+            "text": "。"
+          },
+          "normalizedForm": "。",
+          "oov": false
+        }
+      ]
+    }
+  ]
+}

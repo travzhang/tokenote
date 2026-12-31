@@ -1,0 +1,67 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+# 同一分支有新提交时，取消还在跑的旧任务
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  python:
+    name: Python 服务
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+      - uses: astral-sh/setup-uv@v7
+        with:
+          version: "0.13.10" # 与 Dockerfile 保持一致
+      - run: sudo apt-get update && sudo apt-get install -y espeak-ng
+      # --locked：uv.lock 与 pyproject.toml 不一致时直接失败
+      - run: uv sync --locked
+      - run: uv run --locked pytest
+
+  node:
+    name: Node 工具箱 (Node ${{ matrix.node }})
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    strategy:
+      fail-fast: false
+      matrix:
+        node: ["20.11", "24"]
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: ${{ matrix.node }}
+      - run: npm test
+        working-directory: clients/node
+
+  docker:
+    name: Docker 镜像
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: "24"
+      - name: 构建并启动
+        run: docker compose up --build --detach
+      - name: 等待服务就绪
+        run: curl --fail --silent --show-error --retry 60 --retry-delay 1 --retry-all-errors http://localhost:3000/healthz
+      # 用工具箱处理四种语言的例句，任何一种失败都会返回非 0
+      - name: 端到端生成 HTML
+        run: npm run build
+        working-directory: clients/node
+      - name: 输出服务日志
+        if: failure()
+        run: docker compose logs
